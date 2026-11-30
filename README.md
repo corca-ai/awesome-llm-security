@@ -119,7 +119,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
 
-- [Viridis MCP](https://github.com/viridis-security/mcp-services-sdk): Aristotle-verified MCP services for AI-agent security — adversarial injection detection with bits-at-risk per Adversarial Landauer, VulnCanon source scanning, and Maxwell adaptive proof-of-work defense. Free tier with 1,000 detect calls + 10 canon scans per month. Backing theorems formally proven in Lean 4 by Aristotle (Harmonic, 7/7 verified). ![GitHub Repo stars](https://img.shields.io/github/stars/viridis-security/mcp-services-sdk?style=social)
+- [Viridis Security Preflight](https://github.com/jdhart81/viridis-agent-fleet/tree/main/security-preflight-agent): Static security check for MCP servers — declared auth, closed tool schemas, approval policy for high-impact tools and injection indicators — with a signed, input-redacted receipt and a verifiable badge for passing servers. First assessment per server free, then $1 USDC via x402. Remote: `https://mcp.viridis-security.com/security-preflight/mcp`.
 ## Articles
 
 - [Hacking Auto-GPT and escaping its docker container](https://positive.security/blog/auto-gpt-rce)
