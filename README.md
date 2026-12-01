@@ -118,6 +118,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [Kekkai-AI](https://github.com/Shineos/kekkai-ai): an on-premises AI guardrail engine — deterministic tool-call inspection (tool allowlists, recipient domains, amounts, SQL read-only), Japanese PII detection (My Number, credit card, phone, postal code, bank account), optional local-LLM semantic judgment with human-in-the-loop approval. Verdicts only (ALLOW / BLOCK / HUMAN_REVIEW); the caller enforces them. ![GitHub Repo stars](https://img.shields.io/github/stars/Shineos/kekkai-ai?style=social)
 
 ## Articles
 
