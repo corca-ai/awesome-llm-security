@@ -147,6 +147,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [LLM Security Problems at DEFCON31 Quals](https://github.com/Nautilus-Institute/quals-2023/tree/main/pawan_gupta): the world's top security competition
 - [PromptBounty.io](https://sites.google.com/view/promptbounty/)
 - [PALLMs (Payloads for Attacking Large Language Models)](https://github.com/mik0w/pallms)
+- [Agentic Go-Live Checklist](https://github.com/prodagentlab/agentic-go-live-checklist): a 15-point binary pass/fail go-live checklist for production AI agents, mapped to the OWASP Agentic Top 10 (ASI01–ASI10)
 
 ## Other Useful Resources
 
