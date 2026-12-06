@@ -147,6 +147,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [LLM Security Problems at DEFCON31 Quals](https://github.com/Nautilus-Institute/quals-2023/tree/main/pawan_gupta): the world's top security competition
 - [PromptBounty.io](https://sites.google.com/view/promptbounty/)
 - [PALLMs (Payloads for Attacking Large Language Models)](https://github.com/mik0w/pallms)
+- [Awesome Offensive AI](https://github.com/notholylabs/awesome-offensive-ai): a curated list of AI for offensive security — uncensored/security-tuned models, agentic pentest frameworks, LLM red-teaming tools and MCP tooling for reverse engineering, bug bounty, red team, OSINT, malware analysis and vulnerability research.
 
 ## Other Useful Resources
 
