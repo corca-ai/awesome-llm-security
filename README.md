@@ -118,6 +118,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [Open Agentic CostGuard](https://github.com/xgbtxy/open-agentic-costguard): zero-dependency Node.js 20 deterministic prompt-injection, credential-leak, and budget redline guard with a 12-model hybrid LLM router and Streamable HTTP MCP server ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/open-agentic-costguard?style=social)
 
 ## Articles
 
