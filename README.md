@@ -89,6 +89,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - "Improving Alignment and Robustness with Circuit Breakers", 2024-06, NeurIPS 24, [[paper]](https://www.themoonlight.io/paper/share/3d4b1d35-3e81-4a66-b48a-775896ce708a), [[repo]](https://github.com/GraySwanAI/circuit-breakers)
 
 ### Platform Security
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`, 155 tools) & 80 pay-per-call x402 Base USDC security APIs for MCP tool-poisoning, prompt-injection, API, TLS/DNS & supply-chain audits ([fored.id/audit](https://fored.id/audit)).
 - "LLM Platform Security: Applying a Systematic Evaluation Framework to OpenAI’s ChatGPT Plugins", 2023-09, [[paper]](https://www.themoonlight.io/paper/share/fdb16919-a931-4690-bbf0-602d6feb56e5) [[repo]](https://github.com/llm-platform-security/chatgpt-plugin-eval)
 
 ### Survey
