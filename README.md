@@ -118,6 +118,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [Dexmond MCP Server & Shield SDK](https://github.com/Dexmond-Technologies/dexmond-sdk): Zero-dependency MCP server (`@dexmond/mcp-server`, 34 tools) and JS/Python SDKs for OWASP LLM01 prompt-injection defense, 62-detector DLP/PII redaction, MCP tool-poisoning audit (`dexmond_mcp_audit`), and 17-CWE security review. ![GitHub Repo stars](https://img.shields.io/github/stars/Dexmond-Technologies/dexmond-sdk?style=social)
 
 ## Articles
 
