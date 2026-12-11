@@ -118,6 +118,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [AgentShield MCP](https://github.com/233333hi/agentshield-mcp): Pure-stdlib Python OWASP LLM security scanner, 6-class operator attribution engine, and stdio MCP server (`0.14ms` p50). ![GitHub Repo stars](https://img.shields.io/github/stars/233333hi/agentshield-mcp?style=social)
+- [AgentOps Guard](https://github.com/233333hi/agentops-guard): Local loopback HTTP 403 MCP tool-call policy gate and HTTP 429 spend-velocity / runaway-loop firewall proxy for AI agents. ![GitHub Repo stars](https://img.shields.io/github/stars/233333hi/agentops-guard?style=social)
 
 ## Articles
 
