@@ -118,7 +118,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
-- [QuorumProof](https://quorumproof.com/docs/): Free read-only remote Streamable HTTP MCP server (`https://quorumproof.com/mcp`, Official MCP Registry `com.quorumproof/quorumproof-mcp`) and MIT offline SHA-256/Ed25519 evidence verifier CLI ([quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify)) for deterministic live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits.
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify): MIT-licensed offline SHA-256/Ed25519 evidence-bundle verifier and MCP stdio server (`quorumproof-verify mcp`) for deterministic agent output and release verification, paired with a free read-only hosted Streamable HTTP MCP endpoint (`https://quorumproof.com/mcp`) for live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits. ![GitHub Repo stars](https://img.shields.io/github/stars/Quorum-Proof/quorumproof-verify?style=social)
 
 ## Articles
 
