@@ -118,6 +118,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [Agent Defense Radar](https://github.com/masahiroid/agent-defense-radar): Visualizes recorded model responses to indirect prompt injection in Japanese and English, with and without a guard prompt. ![GitHub Repo stars](https://img.shields.io/github/stars/masahiroid/agent-defense-radar?style=social)
+- [model-audit-lite](https://github.com/masahiroid/model-audit-lite): Inspects Hugging Face model files and compares chat templates before and after GGUF conversion. ![GitHub Repo stars](https://img.shields.io/github/stars/masahiroid/model-audit-lite?style=social)
 
 ## Articles
 
@@ -147,6 +149,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [LLM Security Problems at DEFCON31 Quals](https://github.com/Nautilus-Institute/quals-2023/tree/main/pawan_gupta): the world's top security competition
 - [PromptBounty.io](https://sites.google.com/view/promptbounty/)
 - [PALLMs (Payloads for Attacking Large Language Models)](https://github.com/mik0w/pallms)
+- [Japanese LLM Security](https://github.com/antennefrance/japanese-llm-security): A guide to Japanese datasets and benchmarks for evaluating indirect prompt injection in LLMs and agents.
 
 ## Other Useful Resources
 
