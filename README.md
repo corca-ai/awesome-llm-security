@@ -118,6 +118,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [ai-io-guard](https://github.com/m0shaban/ai-io-guard): Zero-dependency deterministic I/O firewall for AI agents (read-only Text-to-SQL tokenizer, magic-byte/OOXML/Zip-Bomb/XXE inspector, symlink-safe path jail, ReDoS guard, MCP server). ![GitHub Repo stars](https://img.shields.io/github/stars/m0shaban/ai-io-guard?style=social)
+- [prompt-shield-guard](https://github.com/m0shaban/prompt-shield-guard): Zero-dependency English and Arabic prompt-injection detector and RAG context guardrail (MCP server). ![GitHub Repo stars](https://img.shields.io/github/stars/m0shaban/prompt-shield-guard?style=social)
 
 ## Articles
 
