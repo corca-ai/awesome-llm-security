@@ -119,6 +119,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
 - [SHURI](https://github.com/kukrejaagirish/shuri-mcp-security): zero-dependency static scanner for MCP server configs and AI coding-agent rule files (invisible-Unicode prompt injection, tool-description poisoning, unpinned package sources), with SARIF 2.1.0 output ![GitHub Repo stars](https://img.shields.io/github/stars/kukrejaagirish/shuri-mcp-security?style=social)
+
 ## Articles
 
 - [Hacking Auto-GPT and escaping its docker container](https://positive.security/blog/auto-gpt-rce)
