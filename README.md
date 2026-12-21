@@ -118,6 +118,8 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [Taintwall](https://github.com/Askeban/taintwall): Single-binary Go runtime information-flow firewall for LLM + MCP agents with deterministic taint tracking, wire-level secret virtualization (`«sec:...»`), dual enforcement, and EU AI Act Art. 12 audit DAGs. ![GitHub Repo stars](https://img.shields.io/github/stars/Askeban/taintwall?style=social)
+- [Veilgate](https://github.com/Askeban/veilgate-secure-gateway): Zero-trust enterprise MCP gateway in Go with OIDC/OAuth 2.1, SPIFFE/SPIRE mTLS, ~1.1µs CEL RBAC, RFC 8693 token exchange, and SHA-256 tool pinning. ![GitHub Repo stars](https://img.shields.io/github/stars/Askeban/veilgate-secure-gateway?style=social)
 
 ## Articles
 
