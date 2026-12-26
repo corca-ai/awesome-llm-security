@@ -106,6 +106,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 ## Tools
 
 - [UTCP](https://github.com/universal-tool-calling-protocol/): Secure, direct tool-calling to any native endpoint for your AI agent
+- [liebreich-mcp-compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance): MCP server and stdio bridge (`npx -y liebreich-mcp-compliance mcp`) exposing 14 deterministic EU compliance, secret/PII, and regulatory verification tools.
 - [Plexiglass](https://github.com/kortex-labs/plexiglass): a security toolbox for testing and safeguarding LLMs ![GitHub Repo stars](https://img.shields.io/github/stars/kortex-labs/plexiglass?style=social)
 - [PurpleLlama](https://github.com/facebookresearch/PurpleLlama): set of tools to assess and improve LLM security. ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/PurpleLlama?style=social)
 - [Rebuff](https://github.com/protectai/rebuff): a self-hardening prompt injection detector ![GitHub Repo stars](https://img.shields.io/github/stars/protectai/rebuff?style=social)
