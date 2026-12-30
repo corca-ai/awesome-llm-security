@@ -118,6 +118,7 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 - [WhistleBlower](https://github.com/Repello-AI/whistleblower): open-source tool designed to infer the system prompt of an AI agent based on its generated text outputs. ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/whistleblower?style=social)
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection): open-source tool to evaluate prompt injection attacks and defenses on benchmark datasets. ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social)
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar): Open-source CLI security scanner for agentic workflows. ![GitHub Repo stars](https://img.shields.io/github/stars/splx-ai/agentic-radar?style=social)
+- [FrogHacker Defense](https://github.com/wwyhji/froghacker-defense): 63 readable detection rules for AI-security and enterprise events (OWASP LLM Top 10 / ASI, MITRE ATT&CK — prompt injection, MCP tool misuse, memory poisoning, excessive agency, sensitive info disclosure…) plus a blue-team detection engine, honeypot, FIM and SOAR playbooks — pure Python stdlib. ![GitHub Repo stars](https://img.shields.io/github/stars/wwyhji/froghacker-defense?style=social)
 
 ## Articles
 
